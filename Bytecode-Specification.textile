@@ -56,6 +56,12 @@ OPERATIONS 40-5f (pop values from temp stack, perform operation, push result to 
 5a - rs   #2 values
 -
 
+MISC 60-7f
+60 - display_stack   #print entire temp stack
+61 - display   #print top value from temp stack
+
+-
+
 
 -
 -
