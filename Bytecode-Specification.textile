@@ -5,53 +5,55 @@ UNUSED 00-0f
 -
 
 MEMORY 10-1f
+10 - save [id: 32]   #pop value from temp stack and push it to the top stack frame
+11 - load [id: 32]   #retrieve a variable's value and push it to the temp stack
 1a - push_frame  #pushes a new frame to the stack
 1b - pop_frame  #pops a frame from the stack
 -
 
-DEFINE VARIABLES 20-3f (push a new variable to the top stack frame)
-20 - def_i8 [id: 32] [value: 8]
-21 - def_i16 [id: 32] [value: 16]
-22 - def_i32 [id: 32] [value: 32]
-23 - def_i64 [id: 32] [value: 64]
-24 - def_u8 [id: 32] [value: 8]
-25 - def_u16 [id: 32] [value: 16]
-26 - def_u32 [id: 32] [value: 32]
-27 - def_u64 [id: 32] [value: 64]
-28 - def_f32 [id: 32] [value: 32]
-29 - def_f64 [id: 32] [value: 64]
-2a - def_bool [id: 32] [value: 1]
-2b - def_char [id: 32] [value: 8]
-2c - def_rune [id: 32] [value: 32]
+DEFINE VARIABLES 20-3f (push a new variable to the temp stack)
+20 - def_i8 [value: 8]
+21 - def_i16 [value: 16]
+22 - def_i32 [value: 32]
+23 - def_i64 [value: 64]
+24 - def_u8 [value: 8]
+25 - def_u16 [value: 16]
+26 - def_u32 [value: 32]
+27 - def_u64 [value: 64]
+28 - def_f32 [value: 32]
+29 - def_f64 [value: 64]
+2a - def_bool [value: 1]
+2b - def_char [value: 8]
+2c - def_rune [value: 32]
 -
 
-OPERATIONS 40-5f (perform operation on variables, push result to temp stack)
-40 - add [id: 32] [id: 32]
-41 - sub [id: 32] [id: 32]
-42 - mult [id: 32] [id: 32]
-43 - div [id: 32] [id: 32]
-44 - mod [id: 32] [id: 32]
-45 - exp [id: 32] [id: 32]
-46 - neg [id: 32]
-47 - abs [id: 32]
-48 - log [id: 32] [id: 32]
+OPERATIONS 40-5f (perform operation on values from temp stack, push result to temp stack)
+40 - add   #2 values
+41 - sub   #2 values
+42 - mult   #2 values
+43 - div   #2 values
+44 - mod   #2 values
+45 - exp   #2 values
+46 - neg   #1 values
+47 - abs   #1 values
+48 - log   #2 values
 
-4a - eq [id: 32] [id: 32]
-4b - gt [id: 32] [id: 32]
-4c - lt [id: 32] [id: 32]
-4d - gte [id: 32] [id: 32]
-4e - lte [id: 32] [id: 32]
-4f - ne [id: 32] [id: 32]
-50 - or [id: 32] [id: 32]
-51 - and [id: 32] [id: 32]
-52 - not [id: 32]
+4a - eq   #2 values
+4b - gt   #2 values
+4c - lt   #2 values
+4d - gte   #2 values
+4e - lte   #2 values
+4f - ne   #2 values
+50 - or   #2 values
+51 - and   #2 values
+52 - not   #1 values
 
-55 - b_and [id: 32] [id: 32]
-56 - b_or [id: 32] [id: 32]
-57 - b_xor [id: 32] [id: 32]
-58 - b_not [id: 32]
-59 - ls [id: 32] [id: 32]
-5a - rs [id: 32] [id: 32]
+55 - b_and   #2 values
+56 - b_or   #2 values
+57 - b_xor   #2 values
+58 - b_not   #1 values
+59 - ls   #2 values
+5a - rs   #2 values
 -
 
 
