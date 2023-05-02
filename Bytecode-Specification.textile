@@ -1,11 +1,13 @@
 #### OPCODES ####
+-
 
 UNUSED 00-0f
+-
 
 MEMORY 10-1f
 1a - push_frame  #pushes a new frame to the stack
 1b - pop_frame  #pops a frame from the stack
-
+-
 
 DEFINE VARIABLES 20-3f (push a new variable to the top stack frame)
 20 - def_i8 [id: 32] [value: 8]
@@ -21,7 +23,7 @@ DEFINE VARIABLES 20-3f (push a new variable to the top stack frame)
 2a - def_bool [id: 32] [value: 1]
 2b - def_char [id: 32] [value: 8]
 2c - def_rune [id: 32] [value: 32]
-
+-
 
 OPERATIONS 40-5f (perform operation on variables, push result to temp stack)
 40 - add [id: 32] [id: 32]
@@ -50,15 +52,15 @@ OPERATIONS 40-5f (perform operation on variables, push result to temp stack)
 58 - b_not [id: 32]
 59 - ls [id: 32] [id: 32]
 5a - rs [id: 32] [id: 32]
+-
 
 
-
-
-
-
-
-
-
+-
+-
+-
+-
+-
+-
 
 
 DEPRECATED
