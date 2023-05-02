@@ -27,7 +27,7 @@ DEFINE VARIABLES 20-3f (push a new variable to the temp stack)
 2c - def_rune [value: 32]
 -
 
-OPERATIONS 40-5f (perform operation on values from temp stack, push result to temp stack)
+OPERATIONS 40-5f (pop values from temp stack, perform operation, push result to temp stack)
 40 - add   #2 values
 41 - sub   #2 values
 42 - mult   #2 values
